@@ -1,5 +1,5 @@
 ﻿#EXTM3U url-tvg="https://epg.io.vn/epg.xml"
-#PLAYLISTINF:DinhLap version="v09" url="https://bom.so/LitsTivi" list1="https://1.org.vn/vmttv" list2="https://tinyurl.com./vmt47" https://263.org.vn/vmttv https://hqth.me/vietngatv http://s.id/khichtivi
+#PLAYLISTINF:DinhLap version="v10" url="https://bom.so/LitsTivi" list1="https://1.org.vn/vmttv" list2="https://tinyurl.com./vmt47" https://263.org.vn/vmttv https://hqth.me/vietngatv http://s.id/khichtivi
 
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://i.imgur.com/63dG6wi.png",VTV1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246"
