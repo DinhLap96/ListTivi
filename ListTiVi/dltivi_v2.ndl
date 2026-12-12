@@ -59,6 +59,10 @@ https://vtvgo.vn/channel/vtv1
 #https://live.fptplay53.net/live/media/vtv3/live247-hls-avc/vtv3.m3u8
 #https://live.fptplay53.net/fnxch2/vtv1hd_abr.smil/chunklist.m3u8
 #https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
+#EXTINF:0 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
 #EXTINF:0 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/DinhLap96/ListTivi/main/ListTiVi/Logo/VTV2_logo.png",VTV2
 https://vmttv.dpdns.org/tv360/?id=vtv2
 https://vtvgo.vn/channel/vtv2
@@ -103,6 +107,10 @@ https://vtvgo.vn/channel/vtv7
 https://vmttv.dpdns.org/tv360/?id=vtv8
 https://vtvgo.vn/channel/vtv8
 #https://live.fptplay53.net/epzhd1/vtv8hd_vhls.smil/chunklist.m3u8
+#EXTINF:0 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://i.imgur.com/9zVTtsA.png",VTV8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV8_HD/manifest.mpd
 #EXTINF:0 tvg-id="vtv9hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/DinhLap96/ListTivi/main/ListTiVi/Logo/VTV9_logo.png",VTV9
 https://vmttv.dpdns.org/tv360/?id=vtv9
 https://vtvgo.vn/channel/vtv9
